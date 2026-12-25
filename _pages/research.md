@@ -11,6 +11,13 @@ author_profile: true
 Understanding dengue transmission dynamics and evaluating vaccination, Wolbachia-based vector control, and other intervention strategies across different epidemiological settings.
 {% endcomment %}
 
+[**Dengue transmission and intervention modelling**]({{ site.baseurl }}/research/dengue_modelling/)
+
+Understanding dengue transmission dynamics and evaluating
+vaccination, Wolbachia-based vector control, and other
+intervention strategies across different epidemiological
+settings.
+
 **Spatial transmission dynamics and human mobility**
 
 Investigating how spatial heterogeneity, population connectivity, and human mobility influence disease transmission and the effectiveness of control measures.
